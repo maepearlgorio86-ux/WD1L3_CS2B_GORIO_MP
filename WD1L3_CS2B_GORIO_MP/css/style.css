@@ -1,0 +1,429 @@
+
+/* =====================================
+   MAE CLOTH SHOP
+   EXTERNAL CSS STYLESHEET
+===================================== */
+
+/* GENERAL RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f8f6f2;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.top-header {
+    background-color: #171717;
+    color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+}
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.brand-mark {
+    background-color: #c9a66b;
+    color: #171717;
+    font-weight: bold;
+    padding: 10px;
+    border-radius: 50%;
+}
+
+.brand h1 {
+    font-size: 24px;
+    letter-spacing: 1px;
+}
+
+/* NAVIGATION */
+.nav-list {
+    list-style: none;
+    display: flex;
+    gap: 25px;
+}
+
+.nav-list li {
+    position: relative;
+}
+
+.nav-list a {
+    text-decoration: none;
+    color: white;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.nav-list a:hover {
+    color: #c9a66b;
+}
+
+/* DROPDOWN */
+.dropdown-menu {
+    display: none;
+    position: absolute;
+    top: 100%;
+    left: 0;
+    background-color: #222;
+    min-width: 160px;
+    list-style: none;
+    padding: 10px;
+    border-radius: 5px;
+}
+
+.dropdown-menu li {
+    padding: 8px;
+}
+
+.dropdown:hover .dropdown-menu {
+    display: block;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1200px;
+    margin: auto;
+}
+
+/* HERO SECTION */
+.hero {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+    padding: 80px 0;
+    min-height: 450px;
+}
+
+.hero-text {
+    flex: 1;
+}
+
+.eyebrow {
+    color: #b18b50;
+    text-transform: uppercase;
+    font-weight: bold;
+    letter-spacing: 3px;
+    margin-bottom: 15px;
+}
+
+.hero-text h2 {
+    font-size: 48px;
+    color: #171717;
+    margin-bottom: 15px;
+    line-height: 1.2;
+}
+
+.hero-text p {
+    margin-bottom: 20px;
+}
+
+.hero-image {
+    flex: 1;
+    text-align: center;
+}
+
+.cloth-img {
+    width: 100%;
+    max-width: 500px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+.hero-note {
+    font-size: 14px;
+    color: #777;
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    background-color: #171717;
+    color: white;
+    padding: 13px 28px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #c9a66b;
+    color: #171717;
+    transform: translateY(-3px);
+}
+
+/* CONTENT GRID */
+.content-grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 40px 0;
+}
+
+/* CARDS */
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 18px rgba(0,0,0,0.08);
+    margin-bottom: 20px;
+}
+
+.card h2,
+.card h3 {
+    color: #171717;
+    margin-bottom: 15px;
+}
+
+/* FEATURES */
+.features-list {
+    padding-left: 22px;
+}
+
+.features-list li {
+    margin-bottom: 10px;
+}
+
+/* SIZE TABLE */
+.size-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+.size-table th {
+    background-color: #171717;
+    color: white;
+    padding: 12px;
+    text-align: left;
+}
+
+.size-table td {
+    padding: 12px;
+    border-bottom: 1px solid #ddd;
+}
+
+.size-table tr:nth-child(even) {
+    background-color: #f3eee6;
+}
+
+.size-table tr:hover {
+    background-color: #eadcc5;
+}
+
+/* GALLERY */
+.gallery-section {
+    margin: 50px 0;
+}
+
+.gallery-section h2 {
+    text-align: center;
+    font-size: 30px;
+    margin-bottom: 25px;
+    color: #171717;
+}
+
+/* CLOTHING GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.gallery img {
+    width: 100%;
+    height: 280px;
+    object-fit: cover;
+    border-radius: 10px;
+    transition: 0.3s;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+}
+
+.gallery img:hover {
+    transform: scale(1.04);
+}
+
+/* INFORMATION COLUMNS */
+.info-columns {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 25px;
+    margin: 40px 0;
+}
+
+.info-columns ol {
+    padding-left: 22px;
+}
+
+.info-columns li {
+    margin-bottom: 10px;
+}
+
+/* TEXT LINKS */
+.text-link {
+    color: #b18b50;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.text-link:hover {
+    text-decoration: underline;
+    color: #171717;
+}
+
+/* CLOTHING ICON */
+.shoe-icon {
+    font-size: 25px;
+    margin-right: 8px;
+}
+
+/* COLLECTIONS */
+#collections {
+    margin: 35px 0;
+    border-top: 4px solid #c9a66b;
+}
+
+.highlight-text {
+    color: green;
+    font-weight: bolder;
+}
+
+/* FRUIT GALLERY */
+.grid-4-columns {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.fruit-card {
+    background-color: white;
+    border-radius: 10px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+    transition: 0.3s;
+}
+
+.fruit-card:hover {
+    transform: translateY(-7px);
+}
+
+.fruit-card img {
+    width: 100%;
+    height: 180px;
+    object-fit: cover;
+}
+
+.fruit-card h3 {
+    padding: 12px 15px 5px;
+    color: #171717;
+}
+
+.fruit-card p {
+    padding: 0 15px 20px;
+    font-size: 14px;
+    color: #666;
+}
+
+/* FOOTER */
+.footer {
+    background-color: #171717;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 50px;
+}
+
+.footer p {
+    letter-spacing: 1px;
+    font-size: 14px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 900px) {
+
+    .grid-4-columns {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .hero-text h2 {
+        font-size: 38px;
+    }
+}
+
+/* MOBILE DESIGN */
+@media (max-width: 650px) {
+
+    .top-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-list {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero {
+        flex-direction: column;
+        text-align: center;
+        padding: 45px 0;
+    }
+
+    .hero-text h2 {
+        font-size: 32px;
+    }
+
+    .content-grid,
+    .info-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+    }
+
+    .gallery img {
+        height: 250px;
+    }
+
+    .grid-4-columns {
+        grid-template-columns: 1fr;
+    }
+
+    .size-table {
+        font-size: 12px;
+    }
+
+    .size-table th,
+    .size-table td {
+        padding: 8px 5px;
+    }
+
+    .brand h1 {
+        font-size: 20px;
+    }
+}
